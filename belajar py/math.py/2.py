@@ -1,0 +1,7 @@
+import math
+
+a = 2
+b = 3
+
+print(a ** b)
+print(math.sqrt(16))

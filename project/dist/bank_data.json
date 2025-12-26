@@ -1,0 +1,17 @@
+{
+    "accounts": {
+        "malik": {
+            "account_number": "02301",
+            "pin": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3",
+            "balance": 9999999.0,
+            "account_type": "Business",
+            "transactions": [],
+            "created_at": "2025-05-30 23:01:44",
+            "loan_amount": 0,
+            "loan_interest": 0,
+            "is_locked": false,
+            "login_attempts": 0
+        }
+    },
+    "last_update": "2025-05-31 20:59:54"
+}
